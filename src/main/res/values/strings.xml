@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Music Festival</string>
+
+    <string name="headliner">HEADLINER</string>
+
+    <string name="like">♡ Like</string>
+
+    <string name="liked">♥ Liked</string>
+
+    <string name="headliner_details">%1$s · %2$s · %3$s</string>
+
+    <string name="stage_time">%1$s · %2$s</string>
+
+    <string name="like_message">%1$s added to your lineup. See you on %2$s!</string>
+
+</resources>
